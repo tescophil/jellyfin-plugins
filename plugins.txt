@@ -1,0 +1,7 @@
+# One plugin per line: the address of its own manifest.json. To add a plugin, add a line.
+https://raw.githubusercontent.com/tescophil/jellyfin-plugin-bbc-livetv/main/manifest.json
+https://raw.githubusercontent.com/tescophil/jellyfin-plugin-plutotv/main/manifest.json
+https://raw.githubusercontent.com/tescophil/jellyfin-plugin-plextv/main/manifest.json
+https://raw.githubusercontent.com/tescophil/jellyfin-plugin-nownext/main/manifest.json
+https://raw.githubusercontent.com/tescophil/jellyfin-plugin-streammonitor/main/manifest.json
+https://raw.githubusercontent.com/tescophil/whisper-subs/main/manifest.json

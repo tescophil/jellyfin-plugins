@@ -1,0 +1,38 @@
+name: Update the combined manifest
+
+# Picks up new plugin releases every hour. To do it at once: Actions > this workflow > Run workflow.
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['plugins.txt', 'combine.py']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Combine the manifests
+        run: python3 combine.py
+
+      # Also after a plugin's manifest couldn't be read: the others are still brought up to date.
+      - name: Commit if anything changed
+        if: always()
+        run: |
+          git add manifest.json
+          if git diff --cached --quiet; then echo "No new releases."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the combined manifest"
+          git push origin HEAD:main
