@@ -5,6 +5,7 @@ One Jellyfin plugin repository with all of these:
 - [BBC TV](https://github.com/tescophil/jellyfin-plugin-bbc-livetv)
 - [Pluto TV](https://github.com/tescophil/jellyfin-plugin-plutotv)
 - [Plex TV](https://github.com/tescophil/jellyfin-plugin-plextv)
+- [Samsung TV](https://github.com/tescophil/jellyfin-plugin-samsungtv)
 - [Now and Next](https://github.com/tescophil/jellyfin-plugin-nownext)
 - [Stream Monitor](https://github.com/tescophil/jellyfin-plugin-streammonitor)
 - [WhisperSubs](https://github.com/tescophil/whisper-subs) (fork)
