@@ -8,6 +8,22 @@
     "category": "LiveTV",
     "versions": [
       {
+        "version": "1.52.1.0",
+        "changelog": "Channel logos with a dark background of their own no longer get a light card, so they match the other channels. Uses the same shared code as the Pluto TV, Plex TV and Samsung TV plugins again, and Samsung is now in the default duplicate priority list, last. A priority list you have saved stays as it is.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/tescophil/jellyfin-plugin-bbc-livetv/main/dist/bbc-iplayer-livetv_1.52.1.0_jellyfin-12.zip",
+        "checksum": "859be00935293689b9a7e451a5fe1b3f",
+        "timestamp": "2026-12-29T21:56:44Z"
+      },
+      {
+        "version": "1.52.0.0",
+        "changelog": "Channel logos with a dark background of their own no longer get a light card, so they match the other channels. Uses the same shared code as the Pluto TV, Plex TV and Samsung TV plugins again, and Samsung is now in the default duplicate priority list, last. A priority list you have saved stays as it is.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://raw.githubusercontent.com/tescophil/jellyfin-plugin-bbc-livetv/main/dist/bbc-iplayer-livetv_1.52.0.0_jellyfin-10.11.zip",
+        "checksum": "ee76f5261c3369d0047cdd3fe9992c26",
+        "timestamp": "2026-12-29T21:56:44Z"
+      },
+      {
         "version": "1.51.1.0",
         "changelog": "Subtitles are now saved with your recordings. When Jellyfin records a BBC channel, an .srt file with the same name appears next to the recording when it ends, and Jellyfin shows it like any other subtitles. Any number of recordings can run at once, on different channels or the same one, whether or not someone is watching. It doesn't need the Now and Next plugin. To turn it off: Show advanced > Settings > Save subtitles with recordings.",
         "targetAbi": "12.0.0.0",
@@ -852,6 +868,22 @@
     "category": "LiveTV",
     "imageUrl": "https://raw.githubusercontent.com/tescophil/jellyfin-plugin-plutotv/main/assets/logo.png",
     "versions": [
+      {
+        "version": "1.2.25.12",
+        "changelog": "- **Channel logos with a dark background of their own** no longer get a light card, so they match the other channels. The new pictures show after the next Refresh Channels and Jellyfin guide refresh.\n- Same shared code as the BBC TV, Pluto TV, Plex TV and Samsung TV plugins. Samsung is now in the default duplicate priority list, last. A priority list you have saved stays as it is, and doesn't need Samsung added.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-plutotv/releases/download/v1.2.25/pluto-tv_1.2.25.12.zip",
+        "checksum": "0a4be6fab4cb4601a5ec31f4871b21c2",
+        "timestamp": "2026-12-29T21:59:37Z"
+      },
+      {
+        "version": "1.2.25.11",
+        "changelog": "Build for Jellyfin 10.11.x.\n\n- **Channel logos with a dark background of their own** no longer get a light card, so they match the other channels. The new pictures show after the next Refresh Channels and Jellyfin guide refresh.\n- Same shared code as the BBC TV, Pluto TV, Plex TV and Samsung TV plugins. Samsung is now in the default duplicate priority list, last. A priority list you have saved stays as it is, and doesn't need Samsung added.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-plutotv/releases/download/v1.2.25/pluto-tv_1.2.25.11.zip",
+        "checksum": "ab4babf069d6c69177dc194f284b4f75",
+        "timestamp": "2026-12-29T21:59:37Z"
+      },
       {
         "version": "1.2.24.12",
         "changelog": "- The Status tab no longer shows recordings from another plugin's channel. A recording scheduled on a Plex TV channel also appeared under Coming up here when Pluto has a channel of the same name, even one left out as a duplicate. Coming up, the counters and the channel cards now go by which tuner the channel comes from, not by its name.",
@@ -1768,6 +1800,22 @@
     "category": "LiveTV",
     "imageUrl": "https://raw.githubusercontent.com/tescophil/jellyfin-plugin-plextv/main/assets/logo.png",
     "versions": [
+      {
+        "version": "1.4.25.12",
+        "changelog": "- **Channel logos with a dark background of their own** no longer get a light card, so they match the other channels. The new pictures show after the next Refresh Channels and Jellyfin guide refresh.\n- Same shared code as the BBC TV, Pluto TV, Plex TV and Samsung TV plugins. Samsung is now in the default duplicate priority list, last. A priority list you have saved stays as it is, and doesn't need Samsung added.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-plextv/releases/download/v1.4.25/plex-tv_1.4.25.12.zip",
+        "checksum": "06c230a94dff1ed2c01fe624d8f46f27",
+        "timestamp": "2026-12-29T21:59:24Z"
+      },
+      {
+        "version": "1.4.25.11",
+        "changelog": "Build for Jellyfin 10.11.x.\n\n- **Channel logos with a dark background of their own** no longer get a light card, so they match the other channels. The new pictures show after the next Refresh Channels and Jellyfin guide refresh.\n- Same shared code as the BBC TV, Pluto TV, Plex TV and Samsung TV plugins. Samsung is now in the default duplicate priority list, last. A priority list you have saved stays as it is, and doesn't need Samsung added.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-plextv/releases/download/v1.4.25/plex-tv_1.4.25.11.zip",
+        "checksum": "96a8adcb679831baecf18624bfcc2586",
+        "timestamp": "2026-12-29T21:59:24Z"
+      },
       {
         "version": "1.4.24.12",
         "changelog": "- The Status tab now goes by which tuner a channel comes from, not by its name. When Pluto TV or another tuner also lists a channel of the same name, its recordings and viewers no longer show up here under Coming up, in the counters or on the channel cards.",
