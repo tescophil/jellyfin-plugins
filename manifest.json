@@ -2341,6 +2341,22 @@
     "imageUrl": "https://raw.githubusercontent.com/tescophil/jellyfin-plugin-samsungtv/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.2.12",
+        "changelog": "- **Channel logos all sit on the same dark card.** Samsung's logos are solid tiles, and the ones with a black background were put on a light card meant for black lettering. The new pictures show after the next Refresh Channels and Jellyfin guide refresh.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.2/samsung-tv_1.0.2.12.zip",
+        "checksum": "797c91b7c2a77748b3dc8cb01e5db54e",
+        "timestamp": "2026-12-29T21:49:07Z"
+      },
+      {
+        "version": "1.0.2.11",
+        "changelog": "Build for Jellyfin 10.11.x.\n\n- **Channel logos all sit on the same dark card.** Samsung's logos are solid tiles, and the ones with a black background were put on a light card meant for black lettering. The new pictures show after the next Refresh Channels and Jellyfin guide refresh.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.2/samsung-tv_1.0.2.11.zip",
+        "checksum": "2f8090b830703abbd3f4168e8e3b6ac2",
+        "timestamp": "2026-12-29T21:49:07Z"
+      },
+      {
         "version": "1.0.1.12",
         "changelog": "- **Refresh Channels no longer gets stuck.** The service that opens the streams allows only about five channels to be opened in ten seconds, and refuses everything for a while after that. The plugin now waits its turn, so it isn't refused. Opening a channel to watch goes ahead of the checks.\n- Channels left out as duplicates are no longer checked, which roughly halves the work. The progress text shows how many channels are done.\n- The other TV plugins no longer open Samsung TV channels to test them. They are told straight away at startup that this plugin gives way to them.\n- On the first refresh, Jellyfin only gets the channel list once the duplicates have been taken out.\n- If a DNS blocker such as AdGuard blocks a stream address, the log now names the address to allow.",
         "targetAbi": "12.0.0.0",
