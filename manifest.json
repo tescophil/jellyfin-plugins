@@ -2597,6 +2597,22 @@
     "imageUrl": "https://raw.githubusercontent.com/tescophil/jellyfin-plugin-samsungtv/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.11.12",
+        "changelog": "- **Real channel logos on the plugin's page.** The Status and Channels tabs showed generated name cards for most channels. Samsung's logo server refuses web browsers, so the page now loads the logos through your Jellyfin server. A name card is only shown when a channel has no logo or it can't be loaded.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.11/samsung-tv_1.0.11.12.zip",
+        "checksum": "109847bf66869118c7aa7cb0f5c417a7",
+        "timestamp": "2026-12-30T21:44:23Z"
+      },
+      {
+        "version": "1.0.11.11",
+        "changelog": "Build for Jellyfin 10.11.x.\n\n- **Real channel logos on the plugin's page.** The Status and Channels tabs showed generated name cards for most channels. Samsung's logo server refuses web browsers, so the page now loads the logos through your Jellyfin server. A name card is only shown when a channel has no logo or it can't be loaded.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.11/samsung-tv_1.0.11.11.zip",
+        "checksum": "55ee30e963f006d89954745602303c39",
+        "timestamp": "2026-12-30T21:44:23Z"
+      },
+      {
         "version": "1.0.10.12",
         "changelog": "- **Sky News and Sky Sports Stories now start.** 1.0.9 repaired their picture, but Jellyfin had examined them while it was broken, saved that they have no picture size, and keeps that for 30 days. When you open a channel with such details, or its stream is checked, the plugin now removes them and has the channel examined again. Good details are left alone.",
         "targetAbi": "12.0.0.0",
