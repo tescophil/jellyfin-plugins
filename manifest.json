@@ -2501,6 +2501,22 @@
     "imageUrl": "https://raw.githubusercontent.com/tescophil/jellyfin-plugin-samsungtv/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.7.12",
+        "changelog": "- **The stream check now makes the first open of each channel fast.** While it has a channel open, it also saves the details Jellyfin needs before it plays it, so they are there before anybody opens the channel. The first check takes a few MB of each channel; after that only new channels and those Jellyfin has cleared out (after 30 days at most). It leaves this out while somebody is watching a Samsung TV channel, and does the rest at the next check.\n- It can be turned off with \"Make the first open of each channel fast\" on the Stream checks tab (Show advanced).",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.7/samsung-tv_1.0.7.12.zip",
+        "checksum": "c6662e756565fa33a20472f25773308c",
+        "timestamp": "2026-12-30T16:55:57Z"
+      },
+      {
+        "version": "1.0.7.11",
+        "changelog": "Build for Jellyfin 10.11.x.\n\n- **The stream check now makes the first open of each channel fast.** While it has a channel open, it also saves the details Jellyfin needs before it plays it, so they are there before anybody opens the channel. The first check takes a few MB of each channel; after that only new channels and those Jellyfin has cleared out (after 30 days at most). It leaves this out while somebody is watching a Samsung TV channel, and does the rest at the next check.\n- It can be turned off with \"Make the first open of each channel fast\" on the Stream checks tab (Show advanced).",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.7/samsung-tv_1.0.7.11.zip",
+        "checksum": "37674f11efc6fbfb25492e77120f513f",
+        "timestamp": "2026-12-30T16:55:57Z"
+      },
+      {
         "version": "1.0.6.12",
         "changelog": "- **The first time you open a channel is now about as fast as the times after it.** Jellyfin waits three seconds before it examines a channel it has no saved details of. The plugin now examines the start of the stream with Jellyfin's own prober and saves the details first, so Jellyfin skips the wait. Details Jellyfin already has are left alone, and if anything goes wrong Jellyfin does it itself, as before.",
         "targetAbi": "12.0.0.0",
