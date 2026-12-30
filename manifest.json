@@ -2421,6 +2421,22 @@
     "imageUrl": "https://raw.githubusercontent.com/tescophil/jellyfin-plugin-samsungtv/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.5.12",
+        "changelog": "- **A channel that froze after a few seconds and never came back** (seen on Padel Time TV): a sound timestamp split over two packets could reach ffmpeg uncorrected. ffmpeg then made hours of silence, and every restart froze at the same place. Such timestamps are now corrected like any other.\n- When ffmpeg stops, the Log tab now also shows what it said last.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.5/samsung-tv_1.0.5.12.zip",
+        "checksum": "53b5661845fe16136eecc345447c855e",
+        "timestamp": "2026-12-30T13:58:00Z"
+      },
+      {
+        "version": "1.0.5.11",
+        "changelog": "Build for Jellyfin 10.11.x.\n\n- **A channel that froze after a few seconds and never came back** (seen on Padel Time TV): a sound timestamp split over two packets could reach ffmpeg uncorrected. ffmpeg then made hours of silence, and every restart froze at the same place. Such timestamps are now corrected like any other.\n- When ffmpeg stops, the Log tab now also shows what it said last.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.5/samsung-tv_1.0.5.11.zip",
+        "checksum": "6ee6929c6ae70eba2ede1cc792adbc84",
+        "timestamp": "2026-12-30T13:58:00Z"
+      },
+      {
         "version": "1.0.4.12",
         "changelog": "- **A channel Samsung TV itself lists twice under two names** is now left out once. Until now the duplicate check only looked at other tuners. Two Samsung TV channels count as the same when their names share a word and at least 90% of their programmes are the same at the same times. The copy that works is kept.\n- Channels for other regions or languages, and channels without a guide to compare, are never left out this way. To keep both copies, add the channel to \"Always keep\" on the Duplicates tab (Show advanced), which also lists what was left out and why.",
         "targetAbi": "12.0.0.0",
