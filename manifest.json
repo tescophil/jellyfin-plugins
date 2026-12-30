@@ -2533,6 +2533,22 @@
     "imageUrl": "https://raw.githubusercontent.com/tescophil/jellyfin-plugin-samsungtv/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.9.12",
+        "changelog": "- **Sky News, Sky Sports Classics and Sky Sports Stories now play properly.** Sky sends the stream's clock in small packets of their own, which the plugin numbered wrongly. ffmpeg then took parts of the picture for lost and threw away over half of the frames, so the picture broke up or never came. Any other channel that sends its clock this way benefits too.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.9/samsung-tv_1.0.9.12.zip",
+        "checksum": "ad90aaa5293e52f56a1665ee7770b8c5",
+        "timestamp": "2026-12-30T20:38:20Z"
+      },
+      {
+        "version": "1.0.9.11",
+        "changelog": "Build for Jellyfin 10.11.x.\n\n- **Sky News, Sky Sports Classics and Sky Sports Stories now play properly.** Sky sends the stream's clock in small packets of their own, which the plugin numbered wrongly. ffmpeg then took parts of the picture for lost and threw away over half of the frames, so the picture broke up or never came. Any other channel that sends its clock this way benefits too.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.9/samsung-tv_1.0.9.11.zip",
+        "checksum": "e83c1cbfeccabb05de800bb165605787",
+        "timestamp": "2026-12-30T20:38:20Z"
+      },
+      {
         "version": "1.0.8.12",
         "changelog": "- The Log tab no longer shows the same lines several times when the server is slow to answer.\n- When the stream check couldn't save some channels' details for a fast first open, the log now names them.",
         "targetAbi": "12.0.0.0",
