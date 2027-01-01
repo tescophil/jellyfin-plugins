@@ -2629,6 +2629,22 @@
     "imageUrl": "https://raw.githubusercontent.com/tescophil/jellyfin-plugin-samsungtv/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.15.12",
+        "changelog": "- **The CPU is really free again when \"Stream transcoding for this channel is not possible\" shows.** On a slow server the browser asked for the channel a second time while it waited, and Jellyfin then started the same transcode again behind the message. It now stays stopped.\n- **The message appears sooner** for 4K channels, as the transcode is given up earlier and ended at once.\n- What is found for one 4K channel now goes for others with the same kind of picture, and is remembered for a week, also after a restart, so the message shows straight away. HD channels are tried again after an hour. A change to Jellyfin's transcoding settings still clears it.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.15/samsung-tv_1.0.15.12.zip",
+        "checksum": "5d951a295b7b5a51b1e2f5745f85d811",
+        "timestamp": "2027-01-01T12:46:24Z"
+      },
+      {
+        "version": "1.0.15.11",
+        "changelog": "Build for Jellyfin 10.11.x.\n\n- **The CPU is really free again when \"Stream transcoding for this channel is not possible\" shows.** On a slow server the browser asked for the channel a second time while it waited, and Jellyfin then started the same transcode again behind the message. It now stays stopped.\n- **The message appears sooner** for 4K channels, as the transcode is given up earlier and ended at once.\n- What is found for one 4K channel now goes for others with the same kind of picture, and is remembered for a week, also after a restart, so the message shows straight away. HD channels are tried again after an hour. A change to Jellyfin's transcoding settings still clears it.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.15/samsung-tv_1.0.15.11.zip",
+        "checksum": "0fc6cfc80e5268b1e76afa95b667c809",
+        "timestamp": "2027-01-01T12:46:23Z"
+      },
+      {
         "version": "1.0.14.12",
         "changelog": "- **A 4K channel in a browser no longer brings a small server to a halt.** When Jellyfin has to transcode a channel and can't do it in real time, the plugin stops it after about ten seconds. That viewer sees the channel's logo with \"Stream transcoding for this channel is not possible on the current hardware\", and can switch straight to another channel. The next time it shows at once; after a day, a restart or a change to Jellyfin's transcoding settings it is tried again.\n- Anyone else watching the channel, and recordings, carry on as before. A transcode that is busy but keeps up is left alone, and so is a channel that is itself slow.\n- To turn it off, go to the Playback tab (**Show advanced**) and untick **Stop transcodes this server can't keep up with**.",
         "targetAbi": "12.0.0.0",
