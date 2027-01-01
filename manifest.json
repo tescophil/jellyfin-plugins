@@ -2629,6 +2629,22 @@
     "imageUrl": "https://raw.githubusercontent.com/tescophil/jellyfin-plugin-samsungtv/main/assets/logo.png",
     "versions": [
       {
+        "version": "1.0.14.12",
+        "changelog": "- **A 4K channel in a browser no longer brings a small server to a halt.** When Jellyfin has to transcode a channel and can't do it in real time, the plugin stops it after about ten seconds. That viewer sees the channel's logo with \"Stream transcoding for this channel is not possible on the current hardware\", and can switch straight to another channel. The next time it shows at once; after a day, a restart or a change to Jellyfin's transcoding settings it is tried again.\n- Anyone else watching the channel, and recordings, carry on as before. A transcode that is busy but keeps up is left alone, and so is a channel that is itself slow.\n- To turn it off, go to the Playback tab (**Show advanced**) and untick **Stop transcodes this server can't keep up with**.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.14/samsung-tv_1.0.14.12.zip",
+        "checksum": "962ad24ff00ffd2596fe27824d008fd9",
+        "timestamp": "2027-01-01T12:15:40Z"
+      },
+      {
+        "version": "1.0.14.11",
+        "changelog": "Build for Jellyfin 10.11.x.\n\n- **A 4K channel in a browser no longer brings a small server to a halt.** When Jellyfin has to transcode a channel and can't do it in real time, the plugin stops it after about ten seconds. That viewer sees the channel's logo with \"Stream transcoding for this channel is not possible on the current hardware\", and can switch straight to another channel. The next time it shows at once; after a day, a restart or a change to Jellyfin's transcoding settings it is tried again.\n- Anyone else watching the channel, and recordings, carry on as before. A transcode that is busy but keeps up is left alone, and so is a channel that is itself slow.\n- To turn it off, go to the Playback tab (**Show advanced**) and untick **Stop transcodes this server can't keep up with**.",
+        "targetAbi": "10.11.0.0",
+        "sourceUrl": "https://github.com/tescophil/jellyfin-plugin-samsungtv/releases/download/v1.0.14/samsung-tv_1.0.14.11.zip",
+        "checksum": "f7a77caeb4a2e5adeaf8e8e1c2a0a3d4",
+        "timestamp": "2027-01-01T12:15:40Z"
+      },
+      {
         "version": "1.0.13.12",
         "changelog": "- **A message instead of a playback error when a channel is down.** After a playback error, Jellyfin's player could give other channels sound but no picture until you closed it. Now you see the channel's logo with \"Sorry, this channel is temporarily unavailable\", and can switch straight to another channel. The plugin tries again every 30 seconds, and the channel starts by itself when it is back.\n- The same goes for a channel that stops while you watch and can't be restarted, and for when Samsung TV Plus itself can't be reached.\n- A recording keeps going too: it has the message for as long as the channel is down, and then the programme again.",
         "targetAbi": "12.0.0.0",
